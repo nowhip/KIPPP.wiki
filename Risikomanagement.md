@@ -8,7 +8,7 @@ Schaden: 2/5
 Eintrittswahrscheinlichkeit: 3/5
 
 **Steuerung:**
-präventiv: Plan B - mit Java das Backende programmieren -> bedeutet wohl aber mehr Arbeitsstunden
+präventiv: Plan B - mit Java/Javascript das Backende programmieren -> bedeutet wohl aber mehr Arbeitsstunden
 aktiv: Pair Programming -> wir programmieren zu zweit um Fehler früh zu erkennen und uns gegenseitig zu
 helfen
 Zuordnung: Marc
