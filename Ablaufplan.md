@@ -1,1 +1,0 @@
-![11](file:///C:/Users/49179/Downloads/Notiz%2024.03.2025.pdf)
