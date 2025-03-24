@@ -1,6 +1,6 @@
-[Risikomanagement](https://github.com/clydewilmoth/KIPPP/wiki/Risikomanagement)
-
 [Ablaufplan](https://github.com/clydewilmoth/KIPPP/wiki/Ablaufplan)
+
+[Risikomanagement](https://github.com/clydewilmoth/KIPPP/wiki/Risikomanagement)
 
 [Designprototyp (Figma)](https://github.com/clydewilmoth/KIPPP/wiki/Designprototyp-(Figma))
 
