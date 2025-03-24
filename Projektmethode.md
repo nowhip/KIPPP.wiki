@@ -12,7 +12,7 @@ Rollen-Verantwortliche:
 * basic App Design - Hannah
 * Planung/ Recherche - Mustafa
 * GIF/sonstige Designes - Felix
-* Risikomanagement / Backend - Marc
+* Risikomanagement / Dokumentation- Marc
 
 Arbeitspakete: verteilen über Mustafa & Marc, dokumentieren über Github
 
