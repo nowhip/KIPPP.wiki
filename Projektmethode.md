@@ -1,4 +1,6 @@
-### Hybrid aus einer Scrum Abwandlung mit Crystal Clear Elementen
+**Form:** 
+- Hybrid aus einer Scrum Abwandlung mit Crystal Clear Elementen
+
 **Daily Meeting:** 
 - täglich zu Arbeitsbeginn 
 - kurz über Fortschritt Vorhaben ggf. Hilfe suchen 
