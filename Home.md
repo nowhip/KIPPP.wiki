@@ -2,11 +2,11 @@ Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
 
 # Wikilinks
 
-[Projektmethode](https://github.com/clydewilmoth/KIPPP/wiki/Projektmethode)
-
 [Tools](https://github.com/clydewilmoth/KIPPP/wiki/Tools)
 
 [Ablaufplan](https://github.com/clydewilmoth/KIPPP/wiki/Ablaufplan)
+
+[Projektmethode](https://github.com/clydewilmoth/KIPPP/wiki/Projektmethode)
 
 [Risikomanagement](https://github.com/clydewilmoth/KIPPP/wiki/Risikomanagement)
 
