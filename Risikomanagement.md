@@ -21,6 +21,7 @@ _**#FrontendAusfall**_
 **Analyse:**
  Selim ist unser einziger REACT Programmierer, wenn er ausfällt haben wir kein Frontend
 Programmierer
+Ausfall von Selim: Ist Selim für mehr als 3 Tage nicht verfügbar?
 
 **Bewertung:**
 Schaden: 4/5
