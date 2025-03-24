@@ -10,7 +10,7 @@ Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
 
 [Risikomanagement](https://github.com/clydewilmoth/KIPPP/wiki/Risikomanagement)
 
-[Erster Entwurf - Grundidee der App](https://github.com/clydewilmoth/KIPPP/wiki/1.-Entwurf-%E2%80%90-Grundidee-der-App)
+[Erster Entwurf - Grundidee der App](https://github.com/clydewilmoth/KIPPP/wiki/Erster-Entwurf-%E2%80%90-Grundidee-der-App)
 
 # Externe Links
 
