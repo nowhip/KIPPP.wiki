@@ -1,23 +1,3 @@
-_**#KeinerKannRust**_
-
-**Analyse:**
-Da niemand jemals Rust programmiert hat kann es passieren dass wir den Rust Part nicht (in time) schaffen
-
-Fehlende Kentnisse: Ist nach 4 Personenstunden kein Fortschritt erkennbar?
-
-**Bewertung:**
-Schaden: 2/5
-Eintrittswahrscheinlichkeit: 3/5
-
-**Steuerung:**
-reaktiv: Plan B - mit Java/Javascript das Backende programmieren -> bedeutet wohl aber mehr Arbeitsstunden
-präventiv: Pair Programming -> wir programmieren zu zweit um Fehler früh zu erkennen und uns gegenseitig zu
-helfen
-Zuordnung: Marc
-
-
-***
-
 _**#FrontendAusfall**_
 
 **Analyse:**
