@@ -16,7 +16,7 @@
 - Ping Pong Methode: einer programmiert einer testet
 
 **Rollen-Verantwortliche:**
-- * Programmierung Frontend/ Team Leader - Selim
+- * Programmierung / Teamleader - Selim
 - * App Design/Icons - Hannah
 - * Planung/ Recherche - Mustafa
 - * GIF/sonstige Designes - Felix
@@ -28,9 +28,6 @@
 
 **Schätzpunkte:** 
 - Experte der am meisten Ahnung von der Aufgabe hat macht 3 Zeitmethode
-
-**Team Leader:** 
-- Selim
 
 **Crystal Elemente:** 
 - frequent delivery: wir sprechen mit den Kunden bei Fragen
