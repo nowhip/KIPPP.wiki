@@ -1,5 +1,7 @@
 Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
 
+# Produktdokumentation
+
 [Tools](https://github.com/clydewilmoth/KIPPP/wiki/Tools)
 
 [Ablaufplan](https://github.com/clydewilmoth/KIPPP/wiki/Ablaufplan)
@@ -12,7 +14,7 @@ Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
 
 _______________________________________
 
-Um die App zu holen, einfach die Exe downloaden.
+# Downloads
 
 [Link zur aktuellen Version der App](https://github.com/clydewilmoth/KIPPP/tree/master/releases/windows_x64_portable)
 
