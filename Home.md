@@ -12,8 +12,6 @@ Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
 
 [Erster Entwurf - Grundidee der App](https://github.com/clydewilmoth/KIPPP/wiki/1.-Entwurf-%E2%80%90-Grundidee-der-App)
 
-_______________________________________
-
 # Downloads
 
 [Link zur aktuellen Version der App](https://github.com/clydewilmoth/KIPPP/tree/master/releases/windows_x64_portable)
