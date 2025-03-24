@@ -1,6 +1,6 @@
 Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
 
-# Produktdokumentation
+# Wikilinks
 
 [Projektmethode](https://github.com/clydewilmoth/KIPPP/wiki/Projektmethode)
 
@@ -10,13 +10,14 @@ Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
 
 [Risikomanagement](https://github.com/clydewilmoth/KIPPP/wiki/Risikomanagement)
 
-[Designprototyp (Figma)](https://github.com/clydewilmoth/KIPPP/wiki/Designprototyp-(Figma))
-
 [Erster Entwurf - Grundidee der App](https://github.com/clydewilmoth/KIPPP/wiki/1.-Entwurf-%E2%80%90-Grundidee-der-App)
+
+# Externe Links
+
+[Designprototyp (Figma)](https://www.figma.com/proto/RHVSbEJlKHszkFFQeaabKi/KIPPP?node-id=0-1&t=meB9fr9QVY0V4XAg-1)
 
 # Downloads
 
 [Link zur aktuellen Version der App](https://github.com/clydewilmoth/KIPPP/tree/master/releases/windows_x64_portable)
 
-# Downloads
 
