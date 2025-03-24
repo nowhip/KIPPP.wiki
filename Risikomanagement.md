@@ -92,7 +92,8 @@ Zuordnung: Selim
 
 _**#FertigeProgrammDateiLagern**_
 
-Analyse: Wir haben das fertige Programm am Dienstag nicht dabei und können es nicht präsentieren
+**Analyse:**
+ Wir haben das fertige Programm am Dienstag nicht dabei und können es nicht präsentieren
 
 **Bewertung:**
 Schaden 5/5 -> Projekt wäre gescheitert
