@@ -1,4 +1,4 @@
-Willkommen zum Wiki für KIPP, die App für umweltbewussteres Leben!
+Willkommen zum Wiki für KIPPP, die App für umweltbewussteres Leben!
 
 # Wikilinks
 
