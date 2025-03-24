@@ -29,8 +29,8 @@ Schaden: 4/5
 Eintrittswahrscheinlichkeit: 1/5 -> sehr kurze Projektdauer
 
 **Steuerung:**
-präventiv: Plan B -wechsel auf herkömmliches HTML/CSS
-aktiv: Pair Programming -> Selim erklärt uns die basics seines Codes
+reaktiv: wechsel auf herkömmliches HTML/CSS
+präventiv: Pair Programming -> Selim erklärt uns die basics seines Codes
 Zuordnung: Selim
 
 
@@ -49,8 +49,7 @@ Schaden:3/5
 Eintrittswahrscheinlichkeit: 3/5
 
 **Steuerung:**
-präventiv: höhere Schätzung der Zeiten
-aktiv: 3 Point Schätzmethode
+präventiv: höhere Schätzung der Zeiten mit 3 Point Schätzmethode
 wir arbeiten ein Feature nach dem anderen ab
 Zuordnung: Ganzes Team
 
@@ -72,7 +71,7 @@ Eintrittswahrscheinlichkeit: 3/5
 **Steuerung:**
 präventiv: Häufige Kundengespräche um die Wichtigsten Features herauszuarbeiten und sich auf diese zu
 Konzentrieren.
-aktiv: Ein Feature nach dem anderen programmieren, 3 als Ziel Rest ist Bonus
+reaktiv: Unnötige Features streichen: 3 als Hauptziel, rest ist Bonus
 Zuordnung: Selim/Ganzes Team
 
 
@@ -91,7 +90,7 @@ Schaden: 5/5 -> Projekt wäre gescheitert
 Eintrittswahrscheinlichkeit: 1/5
 
 **Steuerung:**
-aktiv: direkt ein funktionierendes ausführbares Programm erstellen, erstmal nur mit Hauptmenü
+präventiv: direkt ein funktionierendes ausführbares Programm erstellen, erstmal nur mit Hauptmenü
 dann mit dem ersten Feature schonmal zum laufen bringen
 Zuordnung: Selim
 
