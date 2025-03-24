@@ -1,1 +1,1 @@
-alo
+[Hier geht es zum Designprototypen](https://www.figma.com/proto/RHVSbEJlKHszkFFQeaabKi/KIPPP?node-id=0-1&t=meB9fr9QVY0V4XAg-1)
