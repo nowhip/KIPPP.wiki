@@ -1,11 +1,15 @@
-### Hybrid aus Scrum Abwandlung mit Crystal Clear Elementen
-Daily Meeting: zu Arbeitsbeginn täglich, kurz über Fortschritt Vorhaben ggf. Hilfe suchen —> Statusbericht
-mit Ampel max. 5 minuten aufschreiben, Arbeitspakete verteilen
+### Hybrid aus einer Scrum Abwandlung mit Crystal Clear Elementen
+**Daily Meeting:** 
+- Täglich zu Arbeitsbeginn 
+- kurz über Fortschritt Vorhaben ggf. Hilfe suchen 
+—> Statusbericht mit Ampel
+- max. 5 Minuten aufschreiben
+- Arbeitspakete verteilen
 
-Review: alle 2 Tage, ausführlicheres Daily Meeting: Meilensteinreview, Zeitplan, Projektdemonstration,
+**Review:** alle 2 Tage, ausführlicheres Daily Meeting: Meilensteinreview, Zeitplan, Projektdemonstration,
 reflective improvement
 
-Pair Programming: Ping Pong Methode für Rust: einer programmiert einer testet
+**Pair Programming:** Ping Pong Methode für Rust: einer programmiert einer testet
 
 Rollen-Verantwortliche:
 * Programmierung Frontend/ Team Leader - Selim
