@@ -6,13 +6,15 @@ Review: alle 2 Tage, ausführlicheres Daily Meeting: Meilensteinreview, Zeitplan
 reflective improvement
 
 Pair Programming: Ping Pong Methode für Rust: einer programmiert einer testet
+
 Rollen-Verantwortliche:
 Programmierung Frontend/ Team Leader - Selim
 basic App Design - Hannah
 Planung/ Recherche - Mustafa
 GIF/sonstige Designes - Felix
 Risikomanagement / Backend - Marc
-Arbeitspakete: verteilen über Team Leader, dokumentieren über Github
+
+Arbeitspakete: verteilen über Mustafa & Marc, dokumentieren über Github
 
 Schätzpunkte: Experte der am meisten Ahnung von der Aufgabe hat macht 3 Zeitmethode
 
