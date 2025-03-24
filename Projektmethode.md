@@ -12,15 +12,9 @@ basic App Design - Hannah
 Planung/ Recherche - Mustafa
 GIF/sonstige Designes - Felix
 Risikomanagement / Backend - Marc
-
-Tools/Technologien : Github,Git, Figma, React, Tauri, Vite,Html/Css/Js/Rust, Discord,Whatsapp, Notability,
-StableDiffusion 3.5 large
-
 Arbeitspakete: verteilen über Team Leader, dokumentieren über Github
 
 Schätzpunkte: Experte der am meisten Ahnung von der Aufgabe hat macht 3 Zeitmethode
-
-Risikomanagement: Risikofälle auf Notability dokumentieren
 
 Team Leader: Selim
 
