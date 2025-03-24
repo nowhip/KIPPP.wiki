@@ -9,7 +9,7 @@ Pair Programming: Ping Pong Methode für Rust: einer programmiert einer testet
 
 Rollen-Verantwortliche:
 * Programmierung Frontend/ Team Leader - Selim
-* basic App Design - Hannah
+* App Design/Icons - Hannah
 * Planung/ Recherche - Mustafa
 * GIF/sonstige Designes - Felix
 * Risikomanagement / Dokumentation- Marc
