@@ -1,1 +1,1 @@
-Github,Git, Figma, React, Tauri, Vite,Html/Css/Js/Rust, Discord,Whatsapp, Notability, StableDiffusion 3.5 large, Inkscape, Coolors
+Github, Git, Figma, React, Tauri, Vite, Html/Css/Js/Rust, Discord, Whatsapp, Notability, StableDiffusion 3.5 large, Inkscape, Coolors
